@@ -6,7 +6,8 @@ a witness the future self appointed.
 """
 import os
 
-# Revised: 'witness' is colder than another wake-up joke.
+# Revised twice: 'witness' is colder than another
+# wake-up joke; semicolon turn kept (90 chars).
 TEXT = (
     "Five snoozes ago you had a plan; now I'm just the witness "
     "your future self asked me to be."
